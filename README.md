@@ -102,16 +102,16 @@ Mode  : Learning • Building • Improving
 
 ## 📈 GitHub Activity
 
-<img src="https://github-readme-stats.vercel.app/api?username=halvest&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00F5FF&icon_color=FF005C&text_color=FFFFFF&rank_icon=github" width="49%" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=halvest&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00F5FF&text_color=FFFFFF" width="49%" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=halvest&theme=tokyonight" width="98%" />
+
+<br /><br />
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=halvest&theme=tokyonight" width="49%" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=halvest&theme=tokyonight" width="49%" />
 
 <br /><br />
 
 <img src="https://streak-stats.demolab.com?user=halvest&theme=tokyonight&hide_border=true&background=0D1117&ring=00F5FF&fire=FF005C&currStreakLabel=00F5FF" width="70%" />
-
-<br /><br />
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=halvest&theme=tokyo-night&bg_color=0D1117&color=00F5FF&line=FF005C&point=FFFFFF&area=true&hide_border=true" width="98%" />
 
 </div>
 
